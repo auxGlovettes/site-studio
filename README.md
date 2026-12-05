@@ -14,6 +14,7 @@ Site d'une seule page (`index.html`), sans dépendance, hébergé gratuitement s
 | `index.html` | Page en français (texte, styles, mise en page) |
 | `en/index.html` | Même page en anglais, accessible sur `/en/` |
 | `photos/` | Photos du studio, partagées par les deux langues |
+| `img/classement-2-etoiles.png` | Logo officiel « Meublé de tourisme 2 étoiles » (Atout France), classement 2026 valable 5 ans |
 | `CNAME` | Nom de domaine personnalisé pour GitHub Pages |
 
 ## Photos
@@ -23,8 +24,8 @@ Les photos sont dans le dossier `photos/` (JPEG, 1 200 px de large, issues de l'
 | Fichier | Utilisation |
 |---|---|
 | `hero.jpg` | Image d'en-tête et aperçu lors d'un partage du lien |
-| `sejour.jpg` | Galerie : séjour et lit double |
-| `alcove.jpg` | Galerie : alcôve et lit double |
+| `sejour.jpg` | Galerie : séjour et lit queen size |
+| `alcove.jpg` | Galerie : alcôve et lit queen size |
 | `cabine.jpg`, `cabine-2.jpg` | Galerie : coin cabine, lits superposés et entrée |
 | `repas.jpg` | Galerie : coin repas |
 | `cuisine.jpg` | Galerie : cuisine |
@@ -55,4 +56,5 @@ Le site est publié par GitHub Pages depuis la branche `main` (Settings → Page
 
 ## À faire plus tard
 
-- Ajouter les étoiles de classement et le numéro d'enregistrement en mairie, une fois obtenus.
+- Ajouter le numéro d'enregistrement en mairie, une fois obtenu.
+- Le classement 2 étoiles obtenu en 2026 est valable 5 ans : penser à mettre à jour le logo et les textes (« classé 2 étoiles ») lors du renouvellement, ou si le classement change.
